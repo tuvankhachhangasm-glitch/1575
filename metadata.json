@@ -1,0 +1,7 @@
+{
+  "name": "AI Fashion Studio",
+  "description": "A professional AI-powered fashion platform for virtual try-ons and garment visualization using Gemini 3 models.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
